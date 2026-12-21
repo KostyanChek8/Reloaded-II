@@ -750,5 +750,25 @@ DRM: «Ви не володітимете нічим і будете щасли�
     <!-- Update 1.30.0: Uhh no strings for Yes and No? -->
     <sys:String x:Key="Yes">Так</sys:String>
     <sys:String x:Key="No">Ні</sys:String>
-    
+
+    	<!-- Update 1.32.0: In-window Download Queue -->
+    <sys:String x:Key="DownloadQueueTitle">Завантаження</sys:String>
+    <sys:String x:Key="DownloadQueueSummaryActive">Завантажується {0}, у черзі {1}</sys:String>
+    <sys:String x:Key="DownloadQueueSummaryIdle">Усі завантаження завершено</sys:String>
+    <sys:String x:Key="DownloadQueueSummaryFailed">{0} не вдалося</sys:String>
+    <sys:String x:Key="DownloadQueueStateQueued">У черзі</sys:String>
+    <sys:String x:Key="DownloadQueueStateCompleted">Завершено</sys:String>
+    <sys:String x:Key="DownloadQueueStateFailed">Не вдалося</sys:String>
+    <sys:String x:Key="DownloadQueueStateCancelled">Скасовано</sys:String>
+    <sys:String x:Key="DownloadQueueErrorTimeout">Час завантаження вийшов. Можливо, сервер зайнятий. Спробуйте пізніше.</sys:String>
+    <sys:String x:Key="DownloadQueueErrorNoMods">Спотворений мод або конфігурація.</sys:String>
+    <sys:String x:Key="DownloadQueueRetry">Заново</sys:String>
+    <sys:String x:Key="DownloadQueueCancel">Скасувати</sys:String>
+    <sys:String x:Key="DownloadQueueDismiss">Відхилити</sys:String>
+    <sys:String x:Key="DownloadQueueClearFinished">Очистити завершені</sys:String>
+    <sys:String x:Key="DownloadQueueDependency">Залежність</sys:String>
+    <sys:String x:Key="DownloadQueueEmpty">Поки що нічого не завантажується</sys:String>
+    <sys:String x:Key="DownloadQueueClose">Закрити</sys:String>
+    <sys:String x:Key="DownloadQueueLaunchBlocked">Зачекайте на завершення завантаження перед запуском.</sys:String>
+
 </ResourceDictionary>
